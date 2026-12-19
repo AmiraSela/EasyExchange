@@ -1,0 +1,25 @@
+* { box-sizing: border-box }
+body { margin:0; background:#f1f3fc; color:#172043; font:16px/1.5 system-ui,sans-serif }
+header { color:white; background:repeating-radial-gradient(circle at 90% 130%,transparent 0 22px,#ffffff20 23px 24px),linear-gradient(115deg,#151940 30%,#5442cc); padding:24px 5% 88px }
+nav, main, h1 { max-width:760px; margin:auto }
+nav, form, li { display:flex; align-items:center; flex-wrap:wrap; gap:12px }
+strong { font-size:25px; margin-right:auto; color:#c8ff88 }
+nav button { color:white; background:transparent; border:none }
+h1 { font-size:clamp(30px,5vw,52px); letter-spacing:-.04em; margin-top:34px }
+main { width:90%; margin-top:-52px }
+section { background:white; padding:clamp(18px,3vw,32px); border-radius:22px; box-shadow:0 10px 32px #22255f0c; min-width:0 }
+nav button[aria-pressed=true] { background:#c8ff88; color:#172043 }
+label, p, ul:empty { font-size:14px; color:#535b77 }
+label { flex:1 1 130px; font-weight:600 }
+input, select, button { font:inherit; border:1px solid #d8ddec; border-radius:11px; background:white; padding:12px }
+input, select { display:block; margin-top:6px; width:100%; color:#192047; font-size:18px }
+button { cursor:pointer; color:#4935bf; padding:6px 10px; font-size:14px }
+button[type=submit] { width:100%; background:#5039d7; color:white; font-weight:650; padding:14px; font-size:16px }
+button:hover { filter:brightness(.92) }
+output { display:block; color:#4834b5; overflow-wrap:anywhere; margin:14px 0 }
+#history + output { background:#eeebff; padding:20px; border-radius:14px; font-size:20px; font-weight:650; margin-bottom:30px }
+ul { list-style:none; padding:0 }
+li { padding:13px 0; border-bottom:1px solid #e6e8f2; gap:6px }
+li span { flex:1 1 145px; font-weight:600; overflow-wrap:anywhere }
+li button:last-child { color:#ab3551 }
+@media(max-width:600px) { strong { width:100% } nav { gap:2px } nav button { padding:6px } }
