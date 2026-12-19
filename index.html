@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EasyExchange | Currency converter</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head><body>
+  <header><nav><strong>⇄ EasyExchange</strong>
+    <button aria-pressed="true">Converter</button><button>Exchange Rates</button><button>History</button>
+  </nav><h1>Converter</h1></header>
+  <main><section><form id="history">
+      <label>Amount<input name="amount" type="number" value="100" min="0" step="any" required></label>
+      <label>From → To<select name="pair" required></select></label>
+      <button type="submit">Convert &amp; save →</button><button type="reset" hidden>Cancel</button>
+    </form><output aria-live="polite"></output></section>
+    <section hidden><p>Starting rates are examples. Edit them to set your own.</p>
+      <ul id="ratesList"></ul><form id="rates">
+        <label>Currency pair<input name="pair" placeholder="USD/MKD" maxlength="7" required></label>
+        <label>Rate for 1 unit<input name="rate" type="number" min="0" step="any" placeholder="56" required></label>
+        <button type="submit">Save rate</button><button type="reset" hidden>Cancel</button>
+      </form><output aria-live="polite"></output></section>
+    <section hidden><ul id="historyList"></ul></section>
+  </main></body></html>
